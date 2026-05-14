@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 25% 97%;
+    --foreground: 20 20% 12%;
+
+    --card: 30 20% 95%;
+    --card-foreground: 20 20% 12%;
+
+    --popover: 30 25% 97%;
+    --popover-foreground: 20 20% 12%;
+
+    --primary: 24 80% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 35 60% 92%;
+    --secondary-foreground: 20 30% 20%;
+
+    --muted: 30 15% 92%;
+    --muted-foreground: 20 10% 45%;
+
+    --accent: 145 40% 42%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 88%;
+    --input: 30 15% 88%;
+    --ring: 24 80% 50%;
+
+    --radius: 0.75rem;
+
+    --earth: 20 30% 22%;
+    --earth-foreground: 30 20% 95%;
+    --savannah: 42 85% 55%;
+    --savannah-foreground: 20 30% 12%;
+    --ocean: 195 70% 45%;
+    --ocean-foreground: 0 0% 100%;
+    --sunset: 15 85% 55%;
+    --sunset-foreground: 0 0% 100%;
+    --safety-green: 145 55% 45%;
+    --safety-yellow: 45 90% 55%;
+    --safety-red: 0 72% 51%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gradient-sunset {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--sunset)));
+  }
+  .bg-gradient-earth {
+    background: linear-gradient(180deg, hsl(var(--earth)), hsl(20 25% 15%));
+  }
+  .bg-gradient-hero {
+    background: linear-gradient(to bottom, transparent 0%, hsl(var(--earth) / 0.7) 60%, hsl(var(--earth)) 100%);
+  }
+}
